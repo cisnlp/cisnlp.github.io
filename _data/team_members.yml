@@ -72,7 +72,7 @@
   number_educ: 2
   education1: M.Sc. Computational Linguistics, LMU Munich
   education2: B.Sc. Computational Linguistics, LMU Munich
-  
+
 - name: Sheng Liang
   photo: sheng.jpg
   info: PhD Student, started January 2020
@@ -117,6 +117,15 @@
   number_educ: 2
   education1: M.Sc. in Computer Engineering, Iran University of Science and Technology, Iran
   education2: B.Sc. in Electrical Engineering, University of Tehran, Iran
+  
+- name: Adrian Mülthaler
+  photo: adrian.jpg
+  info: PhD Student, started September 2026
+  webpage: https://muelthaler.com/
+  email: adrian@cis.lmu.de
+  number_educ: 2
+  education1: M.Sc. Computational Linguistics, LMU Munich
+  education2: B.Sc. Computational Linguistics, LMU Munich
 
 - name: Thomas Schäfer
   photo: male.jpeg 
