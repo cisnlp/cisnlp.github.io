@@ -29,6 +29,8 @@ Presently we have open BSc/MSc thesis positions in the following areas. Kindly a
 - [(MSc) Query-Level Uncertainty for Ability-Aware Routing and Triage in Active Learning]({{ site.baseurl }}/thesis_proposals/2026/Dawar-2026-Project-2.pdf)
 - [(BSc) What Counts as a Fact? Linguistic and Factual Knowledge in Language Models with External Memory]({{ site.baseurl }}/thesis_proposals/2027/Frederic-2027-Project-1.pdf)
 - [(MSc) Knowledgeable, Leaked, or Guessed? What Limited Memory Language Models Still Know Without Their Memory]({{ site.baseurl }}/thesis_proposals/2027/Frederic-2027-Project-2.pdf)
+- [(BSc) Synthetic Corpora in Mechanistic Interpretability: A Survey]({{ site.baseurl }}/thesis_proposals/2027/Jonas-2027-Project-1.pdf)
+- [(MSc) Generating Synthetic Corpora from Simulated Worlds in Rust]({{ site.baseurl }}/thesis_proposals/2027/Jonas-2027-Project-2.pdf)
 - [(BSc/MSc) Relations in the Wild: Collecting Contextual Instances of Relation Triples for the Detection of Latent Representations]({{ site.baseurl }}/thesis_proposals/2026/Lea-2026-Project-1.pdf)
 - [(MSc) Morality-related directions in the activation space of multilingual models]({{ site.baseurl }}/thesis_proposals/2025/Leonor-2025-Project-2.pdf)
 - [(MSc) Effects of Pretraining on Bias in LLMs]({{ site.baseurl }}/thesis_proposals/2026/Leonor-2026-Project-2.pdf)
