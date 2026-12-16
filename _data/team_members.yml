@@ -127,6 +127,15 @@
   education1: M.Sc. Computational Linguistics, LMU Munich
   education2: B.Sc. Computational Linguistics, LMU Munich
 
+- name: Frederic Sadrieh
+  photo: frederic.jpg
+  info: PhD Student, started October 2026
+  webpage: https://fsadrieh.github.io/
+  email: frederic@cis.lmu.de
+  number_educ: 2
+  education1: M.Sc. Computer Science (Data and AI track), Hasso Plattner Institute, University of Potsdam
+  education2: B.Sc. IT Systems Engineering, Hasso Plattner Institute, University of Potsdam
+
 - name: Thomas Schäfer
   photo: male.jpeg 
   info: IT System administration
